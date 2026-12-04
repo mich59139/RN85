@@ -1,10 +1,10 @@
 {
- "maj": "2026-12-04T09:30+01:00",
- "releves": 686,
+ "maj": "2026-12-04T19:10+01:00",
+ "releves": 662,
  "matinees": 31,
  "premiere_matinee": "2026-09-30",
  "derniere_matinee": "2026-11-27",
- "releves_acces": 609,
+ "releves_acces": 585,
  "ecartees": [
   {
    "date": "2026-10-06",
@@ -381,12 +381,6 @@
   {
    "date": "2026-11-23",
    "heure": "07:05",
-   "capture": "large",
-   "raison": "sans_couleur_thorez"
-  },
-  {
-   "date": "2026-11-27",
-   "heure": "07:15",
    "capture": "large",
    "raison": "sans_couleur_thorez"
   }
